@@ -1,0 +1,5 @@
+So, as all projects do occasionally, I sort of put this on the back-burner.  A lot of work going on and a lot of stuff outside of work.  But I'm back.  Let's try to get this back up and running.
+
+Here's some stuff I've been looking at recently that I should consider addressing in this project :
+1. Error handling.  I don't do a lot of this really.  I rely on unwrap quite a lot, which is OK when you're just building something, but is not recommended for anything in production.  Ideally, I'd use the Result type and leverage the ? operator (macro).
+2. Proper solving.  The solver only uses basic approaches so far.  I didn't complete the solver logic for 'only possibility' that I started.  I found myself using the Mutex a lot, which I reckon is indicative of my lack of understanding of the borrowing model.
